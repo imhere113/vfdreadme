@@ -446,6 +446,26 @@
             transform: scale(1.1);
         }
 
+        /* 视频卡片 */
+        .video-card {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .video-card video {
+            width: 100%;
+            display: block;
+            background: #000;
+        }
+
         /* FAQ折叠 */
         .faq-item {
             border-bottom: 1px solid var(--border);
@@ -796,6 +816,38 @@
                     <li><strong>支持各类高级需求定制，可根据实际应用场景进行功能扩展</strong></li>
                 </ul>
                 <p><strong>技术支持联系方式：</strong><br>石工 15990186931<br>刘工 18506839332<br>陈工 18100184350</p>
+                <div style="margin: 8px 0 24px;">
+                    <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 12px;">视频介绍</div>
+                    <div style="display: grid; grid-template-columns: 1fr; gap: 20px;">
+                        <div style="max-width: 640px; width: 100%; margin: 0 auto;">
+                            <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 8px;">外观及端子接口介绍</div>
+                            <div class="video-card">
+                                <video controls preload="metadata">
+                                    <source src="./外观及端子接口介绍.mp4" type="video/mp4">
+                                    您的浏览器不支持视频播放。
+                                </video>
+                            </div>
+                        </div>
+                        <div style="max-width: 640px; width: 100%; margin: 0 auto;">
+                            <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 8px;">一键参数同步</div>
+                            <div class="video-card">
+                                <video controls preload="metadata">
+                                    <source src="./参数同步-final.mp4" type="video/mp4">
+                                    您的浏览器不支持视频播放。
+                                </video>
+                            </div>
+                        </div>
+                        <div style="max-width: 640px; width: 100%; margin: 0 auto;">
+                            <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 8px;">功能简介</div>
+                            <div class="video-card">
+                                <video controls preload="metadata">
+                                    <source src="./功能介绍-final.mp4" type="video/mp4">
+                                    您的浏览器不支持视频播放。
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 <p><strong>外观展示：</strong></p>
                 <p>以下为设备外观示意，包含变频器和手持器两部分。</p>
                 <div style="margin-top: 16px; display: grid; gap: 24px;">
