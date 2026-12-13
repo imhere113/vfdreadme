@@ -895,14 +895,16 @@
                     <li><strong>接地：</strong>变频器与电机必须可靠接地，接地线尽量短且线径满足要求</li>
                 </ul>
                 <p>接线完成后，请再次核对端子编号、线序与紧固情况，确认无误后再上电测试</p>
-                <div style="margin-top: 16px; display: grid; gap: 16px;">
-                    <div>
-                        <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 8px;">接线图1（行程开关）</div>
-                        <img src="./xtjx2.png" alt="系统接线图1（行程开关）" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
-                    </div>
-                    <div>
-                        <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 8px;">接线图2（NPN型接近开关）</div>
-                        <img src="./xtjx11.png" alt="系统接线图2（NPN型接近开关）" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
+                <div style="margin-top: 16px;">
+                    <div style="font-size: 14px; font-weight: 600; color: var(--text); margin: 0 0 8px;">电源接线图</div>
+                    <img src="./ln.png" alt="电源接线图" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
+                    <div class="warning-box">
+                        <span class="warning-icon">⚠️</span>
+                        <div class="warning-text">
+                            <strong>注意：</strong><br>
+                            WVU 接电机，不能接三相电<br>
+                            LN 接 220VAC，不能接 380VAC
+                        </div>
                     </div>
                 </div>
                 <div style="margin-top: 24px;">
@@ -911,10 +913,18 @@
                         <div>
                             <div style="font-size: 13px; color: var(--text-secondary); margin: 0 0 8px;">接口板方案 1</div>
                             <img src="./jkb1.jpg" alt="可选接口板方案1" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
+                            <div style="margin-top: 12px;">
+                                <div style="font-size: 13px; font-weight: 600; color: var(--text); margin: 0 0 8px;">信号线接线1（NPN型接近开关）</div>
+                                <img src="./xtjx11.png" alt="信号线接线1（NPN型接近开关）" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
+                            </div>
                         </div>
                         <div>
                             <div style="font-size: 13px; color: var(--text-secondary); margin: 0 0 8px;">接口板方案 2</div>
                             <img src="./jkb2.png" alt="可选接口板方案2" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
+                            <div style="margin-top: 12px;">
+                                <div style="font-size: 13px; font-weight: 600; color: var(--text); margin: 0 0 8px;">信号线接线2</div>
+                                <img src="./xtjxjy.png" alt="信号线接线2" style="width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);">
+                            </div>
                         </div>
                         <div>
                             <div style="font-size: 13px; color: var(--text-secondary); margin: 0 0 8px;">接口板方案 3</div>
